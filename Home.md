@@ -2,37 +2,37 @@ Welcome to the SDLC_N2_Calculator wiki!
 
 1_Requirements folder Contains:-
 
-  HLR-Folder has High-Level Requirements in tabular form
+    HLR-Folder has High-Level Requirements in tabular form
 
-  LLR-Folder has Low-Level Requirements for every feature in tabular form
+    LLR-Folder has Low-Level Requirements for every feature in tabular form
 
-  Readme.md file has Market Analysis
+    Readme.md file has Market Analysis
 
 
 2_Design folder contains:-
 
-  HLR and LLR Folders which contains:-
+    HLR and LLR Folders which contains:-
 
-   Structural and Behavioral UML Diagrams
+    Structural and Behavioral UML Diagrams
 
 
 3_Implementation folder contains:-
 
-   inc folder- contains all custom header files
+     inc folder- contains all custom header files
 
-   src folder- contains all source C code files
+     src folder- contains all source C code files
 
-   test folder- contains test files
+     test folder- contains test files
 
-   unity folder- contains unity(for Automatic Testing) files
+     unity folder- contains unity(for Automatic Testing) files
   
-   Makefile contains commands for workflows
+     Makefile contains commands for workflows
 
-   project_main.c which the main file
+     project_main.c which contains the main file
 
 4_TestPlan folder contains:-
   
-   Automatic Test Plan in Tabular form
+    Automatic Test Plan in Tabular form
 
 ->When you want to run the calculator follow this Procedure:-
 
